@@ -40,3 +40,6 @@ msgstr "WC Menü Manager"
 
 msgid "WooCommerce Menü Manager"
 msgstr "WooCommerce Menü Manager"
+
+msgid "Bookings"
+msgstr "Buchungen"

@@ -56,3 +56,7 @@ msgstr ""
 #: wc-menu-manager.php:42
 msgid "WooCommerce Menü Manager"
 msgstr ""
+
+#: wc-menu-manager.php:79
+msgid "Bookings"
+msgstr ""

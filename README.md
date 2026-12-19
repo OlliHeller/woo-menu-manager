@@ -1,17 +1,18 @@
 # WooCommerce Menu Manager
 
-Reorganize the WooCommerce admin menu by moving Products, Payments, Analytics, and Marketing into the WooCommerce submenu – fully customizable and multilingual.
+Reorganize the WooCommerce admin menu by moving Products, Payments, Analytics, Marketing, and Bookings into the WooCommerce submenu – fully customizable and multilingual.
 
 [**⬇️ Download neueste Version (zip)**](https://github.com/OlliHeller/woo-menu-manager/releases/download/v1.0.0/wc-menu-manager-v1.0.0.zip)
 
 ## Description (English)
 
-**WooCommerce Menu Manager** allows you to clean up your WordPress admin sidebar by moving up to four WooCommerce top-level menus into the main WooCommerce submenu:
+**WooCommerce Menu Manager** allows you to clean up your WordPress admin sidebar by moving up to five top-level menus into the main WooCommerce submenu:
 
 *   Products
 *   Payments
 *   Analytics
 *   Marketing
+*   Bookings (only if WooCommerce Bookings is active)
 
 You can enable or disable each item individually through the settings page. All menu items continue to function exactly as before – nothing is removed, only reorganized for better usability.
 
@@ -25,12 +26,13 @@ You can enable or disable each item individually through the settings page. All 
 
 ## Beschreibung (Deutsch)
 
-Der **WooCommerce Menu Manager** macht deine WordPress-Administrationsleiste übersichtlicher, indem er bis zu vier Hauptmenüpunkte direkt in das WooCommerce-Untermenü verschiebt:
+Der **WooCommerce Menu Manager** macht deine WordPress-Administrationsleiste übersichtlicher, indem er bis zu fünf Hauptmenüpunkte direkt in das WooCommerce-Untermenü verschiebt:
 
 *   Produkte
 *   Zahlungen
 *   Statistiken
 *   Marketing
+*   Buchungen (nur wenn WooCommerce Bookings aktiv ist)
 
 Jeder Menüpunkt kann separat in den Einstellungen aktiviert werden. Das Plugin ist leichtgewichtig, sicher und beeinträchtigt nicht die Funktionen von WooCommerce.
 
@@ -52,6 +54,10 @@ No. It only reorganizes the menu. All pages continue to work exactly as before.
 Yes. The plugin only acts if WooCommerce is active.
 
 ## Changelog
+
+### 1.1.0
+*   New: Move the "Bookings" menu of WooCommerce Bookings into the WooCommerce submenu (only shown when WooCommerce Bookings is active)
+*   Fix: Removed duplicated plugin code that caused a fatal error on activation
 
 ### 1.0.0
 *   Initial release

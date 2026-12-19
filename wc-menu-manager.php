@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: WooCommerce Menu Manager
- * Description: Reorganize the WooCommerce admin menu by moving Products, Payments, Analytics, and Marketing into the WooCommerce submenu. Fully customizable and multilingual.
- * Version: 1.0.0
+ * Description: Reorganize the WooCommerce admin menu by moving Products, Payments, Analytics, Marketing, and Bookings (WooCommerce Bookings) into the WooCommerce submenu. Fully customizable and multilingual.
+ * Version: 1.1.0
  * Author: Oliver Heller
  * License: GPL-2.0+
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -72,6 +72,40 @@ class WC_Menu_Manager {
 				'cap'    => 'manage_options',
 			),
 		);
+
+		// WooCommerce Bookings: only offered when the plugin is active.
+		if ( $this->is_bookings_active() ) {
+			$this->menus_to_move['bookings'] = array(
+				'name'   => __( 'Bookings', $this->textdomain ),
+				'remove' => 'edit.php?post_type=wc_booking',
+				'add'    => 'edit.php?post_type=wc_booking',
+				'cap'    => 'edit_wc_bookings',
+			);
+		}
+	}
+
+	private function is_bookings_active() {
+		if ( class_exists( 'WC_Bookings' ) ) {
+			return true;
+		}
+		$active_plugins = (array) apply_filters( 'active_plugins', get_option( 'active_plugins', array() ) );
+		if ( in_array( 'woocommerce-bookings/woocommerce-bookings.php', $active_plugins, true ) ) {
+			return true;
+		}
+		if ( is_multisite() ) {
+			$network_plugins = (array) get_site_option( 'active_sitewide_plugins', array() );
+			return isset( $network_plugins['woocommerce-bookings/woocommerce-bookings.php'] );
+		}
+		return false;
+	}
+
+	private function get_settings() {
+		$options = get_option( $this->option_key );
+		if ( ! is_array( $options ) ) {
+			$options = array();
+		}
+		// Menus added in later versions (e.g. Bookings) default to "move" for existing installs.
+		return array_merge( $this->get_default_settings(), $options );
 	}
 
 	private function get_default_settings() {
@@ -144,10 +178,7 @@ class WC_Menu_Manager {
 	}
 
 	public function create_checkbox_field( $args ) {
-		$options = get_option( $this->option_key );
-		if ( ! is_array( $options ) || empty( $options ) ) {
-			$options = $this->get_default_settings();
-		}
+		$options = $this->get_settings();
 		$id = $args['id'];
 		?>
 		<input type="checkbox"
@@ -168,10 +199,7 @@ class WC_Menu_Manager {
 	}
 
 	public function move_menus_based_on_settings() {
-		$options = get_option( $this->option_key );
-		if ( ! is_array( $options ) || empty( $options ) ) {
-			$options = $this->get_default_settings();
-		}
+		$options = $this->get_settings();
 		if ( ! is_admin() || ! is_user_logged_in() || ! $options ) return;
 
 		global $menu;

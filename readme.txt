@@ -4,22 +4,23 @@ Tags: woocommerce, menu, admin, sidebar, navigation
 Requires at least: 6.0
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPL-2.0+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 WC requires at least: 8.0
 WC tested up to: 9.4
 
-Reorganize the WooCommerce admin menu by moving Products, Payments, Analytics, and Marketing into the WooCommerce submenu.
+Reorganize the WooCommerce admin menu by moving Products, Payments, Analytics, Marketing, and Bookings into the WooCommerce submenu.
 
 == Description ==
 
-**WooCommerce Menu Manager** helps you clean up your WordPress admin sidebar by moving up to four WooCommerce top-level menus into the main WooCommerce submenu:
+**WooCommerce Menu Manager** helps you clean up your WordPress admin sidebar by moving up to five top-level menus into the main WooCommerce submenu:
 
 * Products
 * Payments
 * Analytics
 * Marketing
+* Bookings (only if WooCommerce Bookings is active)
 
 You can enable or disable each item individually through the settings page. All menu items continue to function exactly as before — nothing is removed, only reorganized for better usability.
 
@@ -53,6 +54,10 @@ The plugin has not been tested explicitly on multisite setups. Use at your own d
 
 == Changelog ==
 
+= 1.1.0 =
+* New: Move the "Bookings" menu of WooCommerce Bookings into the WooCommerce submenu (only shown when WooCommerce Bookings is active)
+* Fix: Removed duplicated plugin code that caused a fatal error on activation
+
 = 1.0.0 =
 * Initial release
 * Multilingual support via .po/.mo files
@@ -60,6 +65,9 @@ The plugin has not been tested explicitly on multisite setups. Use at your own d
 * Added WooCommerce activation check
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+Adds optional support for the WooCommerce Bookings menu and fixes a fatal error on activation.
 
 = 1.0.0 =
 Initial release.
