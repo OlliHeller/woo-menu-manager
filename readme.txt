@@ -57,6 +57,8 @@ The plugin has not been tested explicitly on multisite setups. Use at your own d
 = 1.1.0 =
 * New: Move the "Bookings" menu of WooCommerce Bookings into the WooCommerce submenu (only shown when WooCommerce Bookings is active)
 * Fix: Removed duplicated plugin code that caused a fatal error on activation
+* Fix: German translation works again (language files now match the English source strings)
+* Fix: Payments menu is hidden for both slugs used by different WooCommerce versions
 
 = 1.0.0 =
 * Initial release

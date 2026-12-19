@@ -55,7 +55,8 @@ class WC_Menu_Manager {
 			),
 			'payments' => array(
 				'name'   => __( 'Payments', $this->textdomain ),
-				'remove' => 'wc-settings&tab=checkout',
+				// Slug differs between WooCommerce versions, so both are hidden.
+				'remove' => array( 'wc-settings&tab=checkout', 'admin.php?page=wc-settings&tab=checkout&from=PAYMENTS_MENU_ITEM' ),
 				'add'    => 'admin.php?page=wc-settings&tab=checkout',
 				'cap'    => 'manage_woocommerce',
 			),
@@ -208,7 +209,7 @@ class WC_Menu_Manager {
 
 		foreach ( $this->menus_to_move as $key => $menu_data ) {
 			if ( isset( $options[ $key ] ) && $options[ $key ] == 1 ) {
-				$remove_slugs[] = $menu_data['remove'];
+				$remove_slugs = array_merge( $remove_slugs, (array) $menu_data['remove'] );
 			}
 		}
 

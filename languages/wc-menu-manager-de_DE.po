@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: WC Menü Manager 3.2\n"
+"Project-Id-Version: WC Menu Manager 1.1.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-11-24 12:00+0000\n"
 "PO-Revision-Date: 2025-11-24 18:53+0100\n"
@@ -11,35 +11,38 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "Produkte"
+msgid "requires WooCommerce to be installed and active."
+msgstr "benötigt ein installiertes und aktives WooCommerce."
+
+msgid "Products"
 msgstr "Produkte"
 
-msgid "Zahlungen"
+msgid "Payments"
 msgstr "Zahlungen"
 
-msgid "Statistiken"
+msgid "Analytics"
 msgstr "Statistiken"
 
 msgid "Marketing"
 msgstr "Marketing"
 
-msgid "Einstellungen"
-msgstr "Einstellungen"
-
-msgid "Wählen Sie die zu verschiebenden Menüpunkte"
-msgstr "Wählen Sie die zu verschiebenden Menüpunkte"
-
-msgid "Wählen Sie die Menüpunkte, die Sie als Untermenü von \"WooCommerce\" anzeigen möchten:"
-msgstr "Wählen Sie die Menüpunkte, die Sie als Untermenü von \"WooCommerce\" anzeigen möchten:"
-
-msgid "In das Untermenü verschieben"
-msgstr "In das Untermenü verschieben"
-
-msgid "WC Menü Manager"
-msgstr "WC Menü Manager"
-
-msgid "WooCommerce Menü Manager"
-msgstr "WooCommerce Menü Manager"
-
 msgid "Bookings"
 msgstr "Buchungen"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "WC Menu Manager"
+msgstr "WC Menü Manager"
+
+msgid "WooCommerce Menu Manager"
+msgstr "WooCommerce Menü Manager"
+
+msgid "Select menu items to move"
+msgstr "Wählen Sie die zu verschiebenden Menüpunkte"
+
+msgid "Choose which menu items to move into the WooCommerce submenu:"
+msgstr "Wählen Sie die Menüpunkte, die Sie als Untermenü von \"WooCommerce\" anzeigen möchten:"
+
+msgid "Move into submenu"
+msgstr "In das Untermenü verschieben"

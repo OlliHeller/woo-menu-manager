@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: WC Menü Manager 3.1\n"
+"Project-Id-Version: WC Menu Manager 1.1.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-11-24 12:00+0000\n"
 "PO-Revision-Date: 2025-11-24 12:00+0000\n"
@@ -17,46 +17,50 @@ msgstr ""
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-WordPress: yes\n"
 
-#: wc-menu-manager.php:45
-msgid "Produkte"
+#: wc-menu-manager.php:23
+msgid "requires WooCommerce to be installed and active."
 msgstr ""
 
-#: wc-menu-manager.php:49
-msgid "Zahlungen"
-msgstr ""
-
-#: wc-menu-manager.php:53
-msgid "Statistiken"
+#: wc-menu-manager.php:51
+msgid "Products"
 msgstr ""
 
 #: wc-menu-manager.php:57
+msgid "Payments"
+msgstr ""
+
+#: wc-menu-manager.php:64
+msgid "Analytics"
+msgstr ""
+
+#: wc-menu-manager.php:70
 msgid "Marketing"
 msgstr ""
 
-#: wc-menu-manager.php:100
-msgid "Einstellungen"
-msgstr ""
-
-#: wc-menu-manager.php:125
-msgid "Wählen Sie die zu verschiebenden Menüpunkte"
-msgstr ""
-
-#: wc-menu-manager.php:130
-msgid "Wählen Sie die Menüpunkte, die Sie als Untermenü von \"WooCommerce\" anzeigen möchten:"
-msgstr ""
-
-#: wc-menu-manager.php:138
-msgid "In das Untermenü verschieben"
-msgstr ""
-
-#: wc-menu-manager.php:40
-msgid "WC Menü Manager"
-msgstr ""
-
-#: wc-menu-manager.php:42
-msgid "WooCommerce Menü Manager"
-msgstr ""
-
-#: wc-menu-manager.php:79
+#: wc-menu-manager.php:80
 msgid "Bookings"
+msgstr ""
+
+#: wc-menu-manager.php:127
+msgid "Settings"
+msgstr ""
+
+#: wc-menu-manager.php:134
+msgid "WC Menu Manager"
+msgstr ""
+
+#: wc-menu-manager.php:145
+msgid "WooCommerce Menu Manager"
+msgstr ""
+
+#: wc-menu-manager.php:161
+msgid "Select menu items to move"
+msgstr ""
+
+#: wc-menu-manager.php:178
+msgid "Choose which menu items to move into the WooCommerce submenu:"
+msgstr ""
+
+#: wc-menu-manager.php:190
+msgid "Move into submenu"
 msgstr ""
